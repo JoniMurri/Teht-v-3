@@ -1,0 +1,5 @@
+-- Luo tietokanta, jos sitä ei ole
+CREATE DATABASE IF NOT EXISTS athletesdb CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
+
+-- Käytä tätä tietokantaa
+USE athletesdb;
